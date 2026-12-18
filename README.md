@@ -1,5 +1,7 @@
 # T-Compare US Telehealth Price Index
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25399713.svg)](https://doi.org/10.5281/zenodo.25399713)
+
 Verified cash-pay pricing for US online telehealth clinics across testosterone replacement therapy (TRT), enclomiphene, sermorelin, and GLP-1 weight-loss programs. Prices were checked against each provider's public page in December 2026. Fields a provider does not publish are left blank rather than estimated.
 
 Live interactive index: https://www.t-compare.com/data
@@ -65,5 +67,7 @@ The data is licensed under [Creative Commons Attribution 4.0 International (CC B
 Suggested citation:
 
 > T-Compare (2026). T-Compare US Telehealth Price Index: TRT, Enclomiphene, Sermorelin, and GLP-1 Clinic Pricing. Version 2026.12. https://www.t-compare.com/data. Licensed under CC BY 4.0.
+
+DOI: [10.5281/zenodo.25399713](https://doi.org/10.5281/zenodo.25399713) (Zenodo record: https://zenodo.org/records/25399713)
 
 The price data is informational only and is not medical advice.
