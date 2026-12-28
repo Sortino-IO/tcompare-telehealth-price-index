@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Sortino-IO/tcompare-telehealth-price-index",
+  "title": "T-Compare: US telehealth price index",
+  "description": "Verified cash prices for 54 US telehealth clinics: TRT, enclomiphene, sermorelin, GLP-1.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.t-compare.com/data",
+  "repository": {
+    "url": "https://github.com/Sortino-IO/tcompare-telehealth-price-index",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.t-compare.com/api/mcp"
+    }
+  ]
+}
